@@ -1,7 +1,7 @@
 {
   "name": "fusio",
   "productName": "fusio",
-  "version": "6.0.0",
+  "version": "7.3.0",
   "description": "Fusio backend app",
   "repository": "github:apioo/fusio-tools-electron",
   "license": "MIT",
